@@ -2,66 +2,115 @@
   "apps": [
     {
       "name": "Catholic Directory and Resources Hub",
+      "slug": "catholic-directory-hub",
       "description": "Faith resources and tools",
-      "url": "https://catholicDevotion.org/",
+      "url": "https://catholicdevotion.org/",
       "tags": [
         "hub",
         "resources"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Église Catholique CI",
+      "slug": "eglise-catholique-ci",
       "description": "Catholic Church in Côte d'Ivoire",
-      "url": "http://annuaire-des-eglises-de-cote-d-ivoire.catholicDevotion.org/",
+      "url": "https://annuaire-des-eglises-de-cote-d-ivoire.catholicdevotion.org/",
       "tags": [
         "french",
         "parish",
-        "Cote d'Ivore",
+        "Cote d'Ivoire",
         "ivory coast"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Light a virtual candle",
+      "slug": "light-a-virtual-candle",
       "description": "Your candle stays lit for 7 days",
-      "url": "https://light-a-virtual-candle.catholicDevotion.org/",
+      "url": "https://light-a-virtual-candle.catholicdevotion.org/",
       "tags": [
         "candle",
         "prayer"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Bougie en Ligne",
+      "slug": "bougie-en-ligne",
       "description": "Allumez une bougie en ligne (français)",
-      "url": "https://allumer-une-bougie-en-ligne.catholicDevotion.org/",
+      "url": "https://allumer-une-bougie-en-ligne.catholicdevotion.org/",
       "tags": [
         "candle",
         "french"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "54-day Rosary Novena tracker - For Petition and Thanksgiving | 3-Day Mystery Cycle Scheduler",
+      "slug": "54-day-rosary-novena-3-day-scheduler",
       "description": "Use our tracker to guide you when making a 54-day Rosary Novena. Joyful, Sorrowful, Glorious",
-      "url": "https://54dayrosarynovena.catholicDevotion.org/54_novena_3-day_rotation_calculator.html",
+      "url": "https://54dayrosarynovena.catholicdevotion.org/54_novena_3-day_rotation_calculator.html",
       "tags": [
         "rosary",
         "novena",
         "54-day",
         "tracker"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "54-day Rosary Novena tracker - For Petition and Thanksgiving | 4-Day Mystery Cycle Scheduler",
+      "slug": "54-day-rosary-novena-4-day-scheduler",
       "description": "Use our tracker to guide you when making a 54-day Rosary Novena. Joyful, Sorrowful, Glorious, Luminous",
-      "url": "https://54dayrosarynovena.catholicDevotion.org/54_novena_4-day_rotation_calculator.html",
+      "url": "https://54dayrosarynovena.catholicdevotion.org/54_novena_4-day_rotation_calculator.html",
       "tags": [
         "rosary",
         "novena",
         "54-day",
         "tracker"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Name2Pray",
+      "slug": "name2pray",
       "description": "Turn any name or number into a moment of prayer - Generate prayer prompts and enjoy a simple devotional experience.",
       "url": "https://name2pray.catholicdevotion.org/",
       "tags": [
@@ -70,16 +119,31 @@
         "Catholic",
         "prayer prompts",
         "reflection"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Ember Day Checker",
+      "slug": "ember-day-checker",
       "description": "Check Ember Days in the liturgical year - Observation of Ember Days",
-      "url": "https://observation-of-ember-days.catholicDevotion.org/",
+      "url": "https://observation-of-ember-days.catholicdevotion.org/",
       "tags": [
         "ember days",
         "calendar"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     }
   ]
 }

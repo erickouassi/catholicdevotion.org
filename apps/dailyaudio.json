@@ -2,96 +2,169 @@
   "apps": [
     {
       "name": "Daily Mass Readings—Audio",
+      "slug": "daily-mass-readings-audio",
       "description": "Central hub for all audio devotions",
       "url": "https://daily-mass-readings-audio.catholicdevotion.org",
       "tags": [
         "PWA",
         "audio",
         "hub"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Liturgical Guide",
+      "slug": "liturgical-guide",
       "description": "Liturgical season-based reflections",
-      "url": "https://liturgicalguide.catholicDevotion.org",
+      "url": "https://liturgicalguide.catholicdevotion.org",
       "tags": [
         "PWA",
         "liturgical",
         "guide"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Advent Guide",
+      "slug": "advent-guide",
       "description": "Daily Advent reflections",
-      "url": "https://adventguide.catholicDevotion.org",
+      "url": "https://adventguide.catholicdevotion.org",
       "tags": [
         "PWA",
         "advent",
         "season"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Christmas Guide",
+      "slug": "christmas-guide",
       "description": "Reflections for the Christmas season",
-      "url": "https://christmasguide.catholicDevotion.org",
+      "url": "https://christmasguide.catholicdevotion.org",
       "tags": [
         "PWA",
         "christmas",
         "season"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Epiphany Guide",
+      "slug": "epiphany-guide",
       "description": "Reflections for Epiphany",
-      "url": "https://epiphanyguide.catholicDevotion.org",
+      "url": "https://epiphanyguide.catholicdevotion.org",
       "tags": [
         "PWA",
         "epiphany",
         "season"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Ordinary Time I Guide",
+      "slug": "ordinary-time-1-guide",
       "description": "Guide for the first part of Ordinary Time",
-      "url": "https://ot1-guide.catholicDevotion.org",
+      "url": "https://ot1-guide.catholicdevotion.org",
       "tags": [
         "PWA",
         "ordinary time",
         "season"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Lent Guide",
+      "slug": "lent-guide",
       "description": "Reflections and guidance for Lent",
-      "url": "https://lentguide.catholicDevotion.org",
+      "url": "https://lentguide.catholicdevotion.org",
       "tags": [
         "PWA",
         "lent",
         "season"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Easter Guide",
+      "slug": "easter-guide",
       "description": "Reflections for the Easter season",
-      "url": "https://easterguide.catholicDevotion.org",
+      "url": "https://easterguide.catholicdevotion.org",
       "tags": [
         "PWA",
         "easter",
         "season"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Ordinary Time II Guide",
+      "slug": "ordinary-time-2-guide",
       "description": "Guide for the second part of Ordinary Time",
-      "url": "https://ot2-guide.catholicDevotion.org",
+      "url": "https://ot2-guide.catholicdevotion.org",
       "tags": [
         "PWA",
         "ordinary time",
         "season"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Way of the Cross",
+      "slug": "way-of-the-cross",
       "description": "Pray the Stations of the Cross",
       "url": "https://the-way-of-the-cross.catholicdevotion.org/",
       "tags": [
@@ -99,10 +172,18 @@
         "cross",
         "lent",
         "devotion"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "The Magnificat",
+      "slug": "the-magnificat",
       "description": "Pray the Magnificat",
       "url": "https://the-magnificat.catholicdevotion.org",
       "tags": [
@@ -110,20 +191,36 @@
         "magnificat",
         "french",
         "prayer"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "The Memorare",
+      "slug": "the-memorare",
       "description": "Pray the Memorare",
       "url": "https://the-memorare.catholicdevotion.org",
       "tags": [
         "PWA",
         "memorare",
         "prayer"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Seek God With Daniel",
+      "slug": "seek-god-with-daniel",
       "description": "21-day fast and prayer journey",
       "url": "https://seek-god-with-daniel.catholicdevotion.org",
       "tags": [
@@ -131,7 +228,14 @@
         "fasting",
         "daniel",
         "21-day"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     }
   ]
 }

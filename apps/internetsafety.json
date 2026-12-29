@@ -2,6 +2,7 @@
   "apps": [
     {
       "name": "SquatGuard",
+      "slug": "squatguard",
       "description": "Detect typosquatting and deceptive domains before visiting suspicious websites.",
       "url": "https://erickouassi.github.io/phishing-warn-extension/",
       "tags": [
@@ -9,10 +10,18 @@
         "phishing",
         "domains",
         "safety"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "File Type Inspector",
+      "slug": "file-type-inspector",
       "description": "Identify potentially dangerous file types and download risks.",
       "url": "https://erickouassi.github.io/File-Inspector-Stop-Fake-Downloads/",
       "tags": [
@@ -20,10 +29,18 @@
         "downloads",
         "files",
         "safety"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "30-Day Digital Discernment Challenge",
+      "slug": "30-day-digital-discernment-challenge",
       "description": "A faith-based challenge to help Catholics develop healthier digital habits.",
       "url": "https://catholicdevotion.org/30-day-digital-discernment-challenge.html",
       "tags": [
@@ -31,7 +48,14 @@
         "discernment",
         "30-day",
         "spiritual"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     }
   ]
 }

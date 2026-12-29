@@ -2,50 +2,90 @@
   "apps": [
     {
       "name": "PrayerNow Hub",
-      "description": "Catholic Devotion & Prayers - Prayer to Jesus, Marian, & More ",
-      "url": "https://prayernow.catholicDevotion.org/",
+      "slug": "prayernow-hub",
+      "description": "Catholic Devotion & Prayers - Prayer to Jesus, Marian, & More",
+      "url": "https://prayernow.catholicdevotion.org/",
       "tags": [
         "prayer",
         "hub"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "The Angelus",
+      "slug": "the-angelus",
       "description": "Pray the Angelus",
-      "url": "https://angelus.catholicDevotion.org/",
+      "url": "https://angelus.catholicdevotion.org/",
       "tags": [
         "PWA",
         "angelus",
         "french",
         "prayer"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Saint of the Day (PrayerNow)",
+      "slug": "saint-of-the-day-prayernow",
       "description": "Saint of the day via PrayerNow",
-      "url": "http://saint-of-the-day.catholicDevotion.org/",
+      "url": "https://saint-of-the-day.catholicdevotion.org/",
       "tags": [
         "saints",
         "daily"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "First Friday Devotion",
+      "slug": "first-friday-devotion",
       "description": "Devotion for First Fridays",
-      "url": "https://the-first-friday.catholicDevotion.org/",
+      "url": "https://the-first-friday.catholicdevotion.org/",
       "tags": [
         "first friday",
         "devotion"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "First Saturday Devotion",
+      "slug": "first-saturday-devotion",
       "description": "Devotion for First Saturdays",
-      "url": "https://the-first-saturday.catholicDevotion.org/",
+      "url": "https://the-first-saturday.catholicdevotion.org/",
       "tags": [
         "first saturday",
         "devotion"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     }
   ]
 }

@@ -2,6 +2,7 @@
   "apps": [
     {
       "name": "Daily Rosary 📿 (Web app)",
+      "slug": "daily-rosary-web",
       "description": "Daily Rosary – Pray the Rosary Anytime (Audio + Tracker)",
       "url": "https://dailyrosary.catholicdevotion.org",
       "tags": [
@@ -9,10 +10,18 @@
         "rosary",
         "audio",
         "daily"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Daily Rosary Audio Prayer (Android)",
+      "slug": "daily-rosary-android",
       "description": "Daily Rosary – Pray the Rosary Anytime (Audio + Tracker)",
       "url": "https://play.google.com/store/apps/details?id=com.erickouassi.dailyrosary",
       "tags": [
@@ -20,10 +29,18 @@
         "rosary",
         "audio",
         "daily"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Daily Rosary Audio Prayer (Chrome Extension)",
+      "slug": "daily-rosary-chrome-extension",
       "description": "Daily Rosary – Pray the Rosary Anytime (Audio)",
       "url": "https://chromewebstore.google.com/detail/daily-rosary/gfcmpabbhmojcgbimghfbhcbaaekanjp",
       "tags": [
@@ -31,10 +48,18 @@
         "rosary",
         "audio",
         "daily"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Daily Rosary Audio Prayer (Spotify)",
+      "slug": "daily-rosary-spotify",
       "description": "Daily Rosary – Pray the Rosary Anytime (Audio)",
       "url": "https://open.spotify.com/show/65ZZTPlNDd8acpcVb6oJR1",
       "tags": [
@@ -43,10 +68,18 @@
         "rosary",
         "audio",
         "daily"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "The Rosary API",
+      "slug": "the-rosary-api",
       "description": "Free API for Rosary schedules & mysteries",
       "url": "https://the-rosary-api.catholicdevotion.org",
       "tags": [
@@ -54,30 +87,54 @@
         "rosary",
         "french",
         "developer"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Le Rosaire du Jour 📿",
+      "slug": "le-rosaire-du-jour-web",
       "description": "Daily Rosary in French",
-      "url": "http://le-rosaire-du-jour.catholicDevotion.org/",
+      "url": "https://le-rosaire-du-jour.catholicdevotion.org/",
       "tags": [
         "PWA",
         "rosary",
         "french"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Le Rosaire du Jour 📿 (Google Play Beta Testers)",
+      "slug": "le-rosaire-du-jour-beta",
       "description": "Daily Rosary in French",
       "url": "https://groups.google.com/g/le-rosaire-du-jour-beta-testers",
       "tags": [
         "Google Play",
         "rosary",
         "french"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Le Rosaire du Jour 📿 (Spotify)",
+      "slug": "le-rosaire-du-jour-spotify",
       "description": "Daily Rosary in French",
       "url": "https://open.spotify.com/show/6dx6x2wyEhy3H3PKbK9fAZ",
       "tags": [
@@ -85,57 +142,104 @@
         "Podcast",
         "rosary",
         "french"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Marian Consecration (33 Days)",
+      "slug": "marian-consecration-33-days",
       "description": "Daily guide for Marian consecration",
-      "url": "https://marian-consecration-day.catholicDevotion.org/",
+      "url": "https://marian-consecration-day.catholicdevotion.org/",
       "tags": [
         "marian",
         "consecration",
         "devotion"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "54-Day Rosary Novena",
+      "slug": "54-day-rosary-novena",
       "description": "Full 54-day Rosary novena journey",
-      "url": "https://54dayrosarynovena.catholicDevotion.org/",
+      "url": "https://54dayrosarynovena.catholicdevotion.org/",
       "tags": [
         "rosary",
         "novena",
         "54-day"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Work, Business & Finance 54-Day Novena",
+      "slug": "work-business-finance-54-day-novena",
       "description": "54-day Rosary novena for work, business, and finance",
-      "url": "https://54DayWorkBizFinance.catholicDevotion.org/",
+      "url": "https://54dayworkbizfinance.catholicdevotion.org/",
       "tags": [
         "rosary",
         "novena",
         "finance"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "54-Day Novena for National Election",
+      "slug": "54-day-novena-national-election",
       "description": "54-day Rosary novena for National Election",
       "url": "https://54daynovenaforelections.catholicdevotion.org/",
       "tags": [
         "rosary",
         "novena",
-        "finance"
-      ]
+        "election"
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     },
     {
       "name": "Saint of the Day",
+      "slug": "saint-of-the-day",
       "description": "Automatically display today's saint",
       "url": "https://saint-of-the-day.catholicdevotion.org",
       "tags": [
         "PWA",
         "saints",
         "daily"
-      ]
+      ],
+      "tier": "paid",
+      "rel": "noopener noreferrer",
+      "badge": "Featured",
+      "pinned_until": null,
+      "expires_at": null,
+      "share_url": null,
+      "built_with": ""
     }
   ]
 }
