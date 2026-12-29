@@ -1,3 +1,141 @@
 {
-  "apps": []
+  "apps": [
+    {
+      "name": "Daily Rosary 📿 (Web app)",
+      "description": "Daily Rosary – Pray the Rosary Anytime (Audio + Tracker)",
+      "url": "https://dailyrosary.catholicdevotion.org",
+      "tags": [
+        "PWA",
+        "rosary",
+        "audio",
+        "daily"
+      ]
+    },
+    {
+      "name": "Daily Rosary Audio Prayer (Android)",
+      "description": "Daily Rosary – Pray the Rosary Anytime (Audio + Tracker)",
+      "url": "https://play.google.com/store/apps/details?id=com.erickouassi.dailyrosary",
+      "tags": [
+        "Google Play",
+        "rosary",
+        "audio",
+        "daily"
+      ]
+    },
+    {
+      "name": "Daily Rosary Audio Prayer (Chrome Extension)",
+      "description": "Daily Rosary – Pray the Rosary Anytime (Audio)",
+      "url": "https://chromewebstore.google.com/detail/daily-rosary/gfcmpabbhmojcgbimghfbhcbaaekanjp",
+      "tags": [
+        "Chrome Web Store",
+        "rosary",
+        "audio",
+        "daily"
+      ]
+    },
+    {
+      "name": "Daily Rosary Audio Prayer (Spotify)",
+      "description": "Daily Rosary – Pray the Rosary Anytime (Audio)",
+      "url": "https://open.spotify.com/show/65ZZTPlNDd8acpcVb6oJR1",
+      "tags": [
+        "Spotify",
+        "Podcast",
+        "rosary",
+        "audio",
+        "daily"
+      ]
+    },
+    {
+      "name": "The Rosary API",
+      "description": "Free API for Rosary schedules & mysteries",
+      "url": "https://the-rosary-api.catholicdevotion.org",
+      "tags": [
+        "api",
+        "rosary",
+        "french",
+        "developer"
+      ]
+    },
+    {
+      "name": "Le Rosaire du Jour 📿",
+      "description": "Daily Rosary in French",
+      "url": "http://le-rosaire-du-jour.catholicDevotion.org/",
+      "tags": [
+        "PWA",
+        "rosary",
+        "french"
+      ]
+    },
+    {
+      "name": "Le Rosaire du Jour 📿 (Google Play Beta Testers)",
+      "description": "Daily Rosary in French",
+      "url": "https://groups.google.com/g/le-rosaire-du-jour-beta-testers",
+      "tags": [
+        "Google Play",
+        "rosary",
+        "french"
+      ]
+    },
+    {
+      "name": "Le Rosaire du Jour 📿 (Spotify)",
+      "description": "Daily Rosary in French",
+      "url": "https://open.spotify.com/show/6dx6x2wyEhy3H3PKbK9fAZ",
+      "tags": [
+        "Spotify",
+        "Podcast",
+        "rosary",
+        "french"
+      ]
+    },
+    {
+      "name": "Marian Consecration (33 Days)",
+      "description": "Daily guide for Marian consecration",
+      "url": "https://marian-consecration-day.catholicDevotion.org/",
+      "tags": [
+        "marian",
+        "consecration",
+        "devotion"
+      ]
+    },
+    {
+      "name": "54-Day Rosary Novena",
+      "description": "Full 54-day Rosary novena journey",
+      "url": "https://54dayrosarynovena.catholicDevotion.org/",
+      "tags": [
+        "rosary",
+        "novena",
+        "54-day"
+      ]
+    },
+    {
+      "name": "Work, Business & Finance 54-Day Novena",
+      "description": "54-day Rosary novena for work, business, and finance",
+      "url": "https://54DayWorkBizFinance.catholicDevotion.org/",
+      "tags": [
+        "rosary",
+        "novena",
+        "finance"
+      ]
+    },
+    {
+      "name": "54-Day Novena for National Election",
+      "description": "54-day Rosary novena for National Election",
+      "url": "https://54daynovenaforelections.catholicdevotion.org/",
+      "tags": [
+        "rosary",
+        "novena",
+        "finance"
+      ]
+    },
+    {
+      "name": "Saint of the Day",
+      "description": "Automatically display today's saint",
+      "url": "https://saint-of-the-day.catholicdevotion.org",
+      "tags": [
+        "PWA",
+        "saints",
+        "daily"
+      ]
+    }
+  ]
 }

@@ -1,0 +1,51 @@
+{
+  "apps": [
+    {
+      "name": "PrayerNow Hub",
+      "description": "Catholic Devotion & Prayers - Prayer to Jesus, Marian, & More ",
+      "url": "https://prayernow.catholicDevotion.org/",
+      "tags": [
+        "prayer",
+        "hub"
+      ]
+    },
+    {
+      "name": "The Angelus",
+      "description": "Pray the Angelus",
+      "url": "https://angelus.catholicDevotion.org/",
+      "tags": [
+        "PWA",
+        "angelus",
+        "french",
+        "prayer"
+      ]
+    },
+    {
+      "name": "Saint of the Day (PrayerNow)",
+      "description": "Saint of the day via PrayerNow",
+      "url": "http://saint-of-the-day.catholicDevotion.org/",
+      "tags": [
+        "saints",
+        "daily"
+      ]
+    },
+    {
+      "name": "First Friday Devotion",
+      "description": "Devotion for First Fridays",
+      "url": "https://the-first-friday.catholicDevotion.org/",
+      "tags": [
+        "first friday",
+        "devotion"
+      ]
+    },
+    {
+      "name": "First Saturday Devotion",
+      "description": "Devotion for First Saturdays",
+      "url": "https://the-first-saturday.catholicDevotion.org/",
+      "tags": [
+        "first saturday",
+        "devotion"
+      ]
+    }
+  ]
+}

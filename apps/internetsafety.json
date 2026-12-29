@@ -1,0 +1,37 @@
+{
+  "apps": [
+    {
+      "name": "SquatGuard",
+      "description": "Detect typosquatting and deceptive domains before visiting suspicious websites.",
+      "url": "https://erickouassi.github.io/phishing-warn-extension/",
+      "tags": [
+        "security",
+        "phishing",
+        "domains",
+        "safety"
+      ]
+    },
+    {
+      "name": "File Type Inspector",
+      "description": "Identify potentially dangerous file types and download risks.",
+      "url": "https://erickouassi.github.io/File-Inspector-Stop-Fake-Downloads/",
+      "tags": [
+        "security",
+        "downloads",
+        "files",
+        "safety"
+      ]
+    },
+    {
+      "name": "30-Day Digital Discernment Challenge",
+      "description": "A faith-based challenge to help Catholics develop healthier digital habits.",
+      "url": "https://catholicdevotion.org/30-day-digital-discernment-challenge.html",
+      "tags": [
+        "digital",
+        "discernment",
+        "30-day",
+        "spiritual"
+      ]
+    }
+  ]
+}

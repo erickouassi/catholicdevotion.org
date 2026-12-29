@@ -1,0 +1,137 @@
+{
+  "apps": [
+    {
+      "name": "Daily Mass Readings—Audio",
+      "description": "Central hub for all audio devotions",
+      "url": "https://daily-mass-readings-audio.catholicdevotion.org",
+      "tags": [
+        "PWA",
+        "audio",
+        "hub"
+      ]
+    },
+    {
+      "name": "Liturgical Guide",
+      "description": "Liturgical season-based reflections",
+      "url": "https://liturgicalguide.catholicDevotion.org",
+      "tags": [
+        "PWA",
+        "liturgical",
+        "guide"
+      ]
+    },
+    {
+      "name": "Advent Guide",
+      "description": "Daily Advent reflections",
+      "url": "https://adventguide.catholicDevotion.org",
+      "tags": [
+        "PWA",
+        "advent",
+        "season"
+      ]
+    },
+    {
+      "name": "Christmas Guide",
+      "description": "Reflections for the Christmas season",
+      "url": "https://christmasguide.catholicDevotion.org",
+      "tags": [
+        "PWA",
+        "christmas",
+        "season"
+      ]
+    },
+    {
+      "name": "Epiphany Guide",
+      "description": "Reflections for Epiphany",
+      "url": "https://epiphanyguide.catholicDevotion.org",
+      "tags": [
+        "PWA",
+        "epiphany",
+        "season"
+      ]
+    },
+    {
+      "name": "Ordinary Time I Guide",
+      "description": "Guide for the first part of Ordinary Time",
+      "url": "https://ot1-guide.catholicDevotion.org",
+      "tags": [
+        "PWA",
+        "ordinary time",
+        "season"
+      ]
+    },
+    {
+      "name": "Lent Guide",
+      "description": "Reflections and guidance for Lent",
+      "url": "https://lentguide.catholicDevotion.org",
+      "tags": [
+        "PWA",
+        "lent",
+        "season"
+      ]
+    },
+    {
+      "name": "Easter Guide",
+      "description": "Reflections for the Easter season",
+      "url": "https://easterguide.catholicDevotion.org",
+      "tags": [
+        "PWA",
+        "easter",
+        "season"
+      ]
+    },
+    {
+      "name": "Ordinary Time II Guide",
+      "description": "Guide for the second part of Ordinary Time",
+      "url": "https://ot2-guide.catholicDevotion.org",
+      "tags": [
+        "PWA",
+        "ordinary time",
+        "season"
+      ]
+    },
+    {
+      "name": "Way of the Cross",
+      "description": "Pray the Stations of the Cross",
+      "url": "https://the-way-of-the-cross.catholicdevotion.org/",
+      "tags": [
+        "PWA",
+        "cross",
+        "lent",
+        "devotion"
+      ]
+    },
+    {
+      "name": "The Magnificat",
+      "description": "Pray the Magnificat",
+      "url": "https://the-magnificat.catholicdevotion.org",
+      "tags": [
+        "PWA",
+        "magnificat",
+        "french",
+        "prayer"
+      ]
+    },
+    {
+      "name": "The Memorare",
+      "description": "Pray the Memorare",
+      "url": "https://the-memorare.catholicdevotion.org",
+      "tags": [
+        "PWA",
+        "memorare",
+        "prayer"
+      ]
+    },
+    {
+      "name": "Seek God With Daniel",
+      "description": "21-day fast and prayer journey",
+      "url": "https://seek-god-with-daniel.catholicdevotion.org",
+      "tags": [
+        "PWA",
+        "fasting",
+        "daniel",
+        "21-day"
+      ]
+    }
+  ]
+}
